@@ -1,0 +1,87 @@
+FEATURE DESCRIPTIONS
+================================================================================
+
+Feature 10179 @ Layer 25:
+  references to objects, their relationships, and attributes in programming contexts
+
+Feature 10550 @ Layer 15:
+  instances of the word "support" and related phrases
+
+Feature 11223 @ Layer 9:
+  references to places, specifically cities and regions
+
+Feature 11720 @ Layer 20:
+  terms related to electrical properties and circuit components
+
+Feature 12232 @ Layer 10:
+  specific references or indicators of evidence and related affirmations in various contexts
+
+Feature 12493 @ Layer 2:
+   punctuation and formatting elements
+
+Feature 12737 @ Layer 14:
+  references to accountability and the consequences of actions on individuals and communities
+
+Feature 14738 @ Layer 22:
+  references to the word "Ambrosia" and its variations, indicating a focus on specific products or subjects associated with it
+
+Feature 1509 @ Layer 6:
+  terms related to resources and their management
+
+Feature 16331 @ Layer 16:
+  numerical values and references to dates or events
+
+Feature 2762 @ Layer 9:
+  phrases indicating possession or having something
+
+Feature 3056 @ Layer 9:
+   patterns related to coding structures or syntax
+
+Feature 3549 @ Layer 15:
+   collective sentiments or actions among groups of people
+
+Feature 3874 @ Layer 6:
+  terms related to memory and cognitive processes
+
+Feature 4321 @ Layer 17:
+   technical identifiers and structure within coding or data management contexts
+
+Feature 462 @ Layer 7:
+   code-related terms and function calls related to user interface notifications and bootstrap styles
+
+Feature 4854 @ Layer 8:
+   CSS properties and values related to layout and styling
+
+Feature 4977 @ Layer 24:
+  specific shoe types and attributes related to a legal case context
+
+Feature 5 @ Layer 0:
+  terms related to triggers in various contexts
+
+Feature 5339 @ Layer 27:
+  None
+
+Feature 558 @ Layer 6:
+  phrases that indicate personalized requirements or specifications
+
+Feature 5999 @ Layer 24:
+  elements related to discussing intentions and actions
+
+Feature 6804 @ Layer 10:
+   structured elements in textual content, such as blockquotes and references
+
+Feature 7017 @ Layer 17:
+   code-related terms and structures used in JavaScript, particularly those related to asynchronous data fetching and state management with Redux
+
+Feature 7499 @ Layer 18:
+  references to specific authors and their works
+
+Feature 883 @ Layer 10:
+  conditional statements and their logical structures in programming
+
+Feature 9183 @ Layer 11:
+  terms related to targeting and analyzing multicultural audiences in marketing
+
+Feature 9604 @ Layer 24:
+   references to individuals and specific contextual details
+
