@@ -1,0 +1,78 @@
+TOP COMMON FEATURES - TWO-HOP REASONING CIRCUIT
+================================================================================
+
+Rank 1: Layer 0 | Token 'capital' | Feature 13016
+  Influence: 0.794
+  Description:  journal titles such as PLOS, academic titles and names of researchers
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/13016
+
+Rank 2: Layer 6 | Token 'is' | Feature 15095
+  Influence: 0.788
+  Description:  words related to various types of lists and descriptive items
+  URL: https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-transcoder-16k/15095
+
+Rank 3: Layer 1 | Token 'of' | Feature 3431
+  Influence: 0.788
+  Description: the word "of"
+  URL: https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-transcoder-16k/3431
+
+Rank 4: Layer 0 | Token 'state' | Feature 5879
+  Influence: 0.787
+  Description:  terms related to code, specifically Android and app development, plus words that indicate a problem
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/5879
+
+Rank 5: Layer 2 | Token 'state' | Feature 2051
+  Influence: 0.787
+  Description:  code snippets related to licensing, copyrights, or importing libraries
+  URL: https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-transcoder-16k/2051
+
+Rank 6: Layer 1 | Token 'capital' | Feature 11439
+  Influence: 0.787
+  Description:  words related to towns
+  URL: https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-transcoder-16k/11439
+
+Rank 7: Layer 0 | Token 'containing' | Feature 8489
+  Influence: 0.786
+  Description:  words related to reports, experiments, systems and research
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/8489
+
+Rank 8: Layer 0 | Token 'state' | Feature 16325
+  Influence: 0.786
+  Description:  terms related to cities, schools, food, or careers
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/16325
+
+Rank 9: Layer 0 | Token 'containing' | Feature 4377
+  Influence: 0.785
+  Description: phrases that describe locations or circumstances
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/4377
+
+Rank 10: Layer 0 | Token 'is' | Feature 12215
+  Influence: 0.784
+  Description: the word "is"
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/12215
+
+Rank 11: Layer 3 | Token 'The' | Feature 12908
+  Influence: 0.784
+  Description: articles and pronouns, especially possessives of "I", "my", some french text, and some parts of legal documents
+  URL: https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-transcoder-16k/12908
+
+Rank 12: Layer 1 | Token 'capital' | Feature 726
+  Influence: 0.784
+  Description:  code or data snippets from various programming languages and data formats
+  URL: https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-transcoder-16k/726
+
+Rank 13: Layer 0 | Token 'state' | Feature 14111
+  Influence: 0.783
+  Description:  the word "State" when it refers to a geographic location or a formal organization
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/14111
+
+Rank 14: Layer 11 | Token 'The' | Feature 389
+  Influence: 0.783
+  Description: capital letters standing alone or at the beginning of words
+  URL: https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-transcoder-16k/389
+
+Rank 15: Layer 0 | Token 'capital' | Feature 16170
+  Influence: 0.783
+  Description: words related to programming code, math, anatomy, medicine, structure, and anything that can range.
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/16170
+

@@ -1,0 +1,78 @@
+TOP COMMON FEATURES - TWO-HOP REASONING CIRCUIT
+================================================================================
+
+Rank 1: Layer 0 | Token 'capital' | Feature 13016
+  Influence: 0.794
+  Description: references to incarceration and prison-related terms
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/13016
+
+Rank 2: Layer 6 | Token 'is' | Feature 15095
+  Influence: 0.788
+  Description: parentheses and their contents
+  URL: https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/15095
+
+Rank 3: Layer 1 | Token 'of' | Feature 3431
+  Influence: 0.788
+  Description: terms related to the existence or possession of an item or concept
+  URL: https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/3431
+
+Rank 4: Layer 0 | Token 'state' | Feature 5879
+  Influence: 0.787
+  Description: references to powdered forms of substances
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/5879
+
+Rank 5: Layer 2 | Token 'state' | Feature 2051
+  Influence: 0.787
+  Description: references to "Synechocystis," a genus of cyanobacteria
+  URL: https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/2051
+
+Rank 6: Layer 1 | Token 'capital' | Feature 11439
+  Influence: 0.787
+  Description:  numerical data or measurements
+  URL: https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/11439
+
+Rank 7: Layer 0 | Token 'containing' | Feature 8489
+  Influence: 0.786
+  Description: instances of the word "late" as well as expressions indicating brilliance
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/8489
+
+Rank 8: Layer 0 | Token 'state' | Feature 16325
+  Influence: 0.786
+  Description: references to mold and its effects
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/16325
+
+Rank 9: Layer 0 | Token 'containing' | Feature 4377
+  Influence: 0.785
+  Description: conclusions or summaries in the text
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/4377
+
+Rank 10: Layer 0 | Token 'is' | Feature 12215
+  Influence: 0.784
+  Description: technical terms and components related to programming and encryption
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/12215
+
+Rank 11: Layer 3 | Token 'The' | Feature 12908
+  Influence: 0.784
+  Description: instances of advice and counsel related to legal or medical contexts
+  URL: https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/12908
+
+Rank 12: Layer 1 | Token 'capital' | Feature 726
+  Influence: 0.784
+  Description: modal verbs indicating possibility or hypothetical scenarios
+  URL: https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/726
+
+Rank 13: Layer 0 | Token 'state' | Feature 14111
+  Influence: 0.783
+  Description: the repeated use of the pronoun "he"
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/14111
+
+Rank 14: Layer 11 | Token 'The' | Feature 389
+  Influence: 0.783
+  Description: mentions of awards and recognition for educators
+  URL: https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/389
+
+Rank 15: Layer 0 | Token 'capital' | Feature 16170
+  Influence: 0.783
+  Description: references to streets or avenues
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/16170
+

@@ -1,0 +1,21 @@
+rank,layer,token,token_name,feature,importance,avg_activation,avg_influence,description,url
+1,13,1,The,8128,69.21247691522386,101.25414276123047,0.6835520505905152, phrases related to resource management and allocation,https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/8128
+2,17,5,state,13250,45.96788308880059,68.8037109375,0.6681017994880676, occurrences of specific proper nouns or formal titles,https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/13250
+3,24,8,is,13277,35.671518720727946,115.25976257324218,0.309488046169281,scientific terminology related to medical research and statistical significance,https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/13277
+4,15,2,capital,4494,33.3946316247398,72.0208511352539,0.4636800467967987,repetitive phrases or constructs within the text,https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/4494
+5,25,8,is,553,21.822528125912626,39.37050552368164,0.5542862057685852, references to education and educators,https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/553
+6,25,8,is,9975,21.609998766173856,47.19537200927734,0.4578838527202606,"references to familial relationships, particularly focusing on wives and daughters",https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/9975
+7,20,7,[CITY],221,18.721900551357393,26.29010353088379,0.7121273040771484, technical terminology related to assemblies and their attributes,https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/221
+8,25,8,is,16302,17.544816588720778,42.088462829589844,0.41685572266578674,questions about specific terms or concepts,https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/16302
+9,20,8,is,5916,16.782924191502282,44.10580978393555,0.380515044927597, links or references to additional content or related materials,https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/5916
+10,24,8,is,5999,16.559926316676417,39.54877395629883,0.4187216103076935,elements related to discussing intentions and actions,https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/5999
+11,21,8,is,5943,16.263236996060982,54.66401290893555,0.2975126802921295,phrases and questions related to procedural instructions and inquiries,https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/5943
+12,17,7,[CITY],13508,15.589243257683002,22.821846771240235,0.6830842137336731,"elements related to lists, structured data, and textual organization",https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/13508
+13,4,2,capital,14857,15.553390699484225,25.776042938232422,0.6034049034118653, function declarations and their usages,https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/14857
+14,18,8,is,8959,13.25120985026937,40.303765869140626,0.3287834167480469,action verbs related to writing or creating content,https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/8959
+15,19,8,is,1445,13.236011463694272,29.970320892333984,0.44163729548454284,suggestions or recommendations for actions or alternatives,https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/1445
+16,3,2,capital,3205,12.568892107504803,18.773801803588867,0.6694910407066346, names or initials of individuals associated with legal or judicial contexts,https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/3205
+17,0,4,the,3820,12.43434611433463,27.234525680541992,0.4565655469894409,"phrases related to ""terms.""",https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/3820
+18,25,8,is,12025,12.331325268506951,24.121002197265625,0.5112277328968048,reliable sources of statistical data and reports,https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/12025
+19,22,8,is,4999,11.93855903221538,30.442123413085938,0.3921723484992981,"references to a specific name or term with the prefix ""Hy.""",https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/4999
+20,0,8,is,11375,11.889674407446737,35.17251434326172,0.33803879618644717, concepts and terminology related to computing,https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/11375

@@ -1,0 +1,143 @@
+NEURONPEDIA FEATURE DESCRIPTIONS
+================================================================================
+
+Layer 0, Feature 11
+  Positions: [2, 5, 7, 8]
+  Description:  the string "ot"
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/11
+
+Layer 0, Feature 13
+  Positions: [2, 7, 8]
+  Description: the phrase "no matter how"
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/13
+
+Layer 0, Feature 14
+  Positions: [2, 7, 8]
+  Description:  occurrences of the word "even", the word "both" and variations of the word "meet"
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/14
+
+Layer 0, Feature 16
+  Positions: [7, 8]
+  Description:  words related to political administration and legal rights
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/16
+
+Layer 0, Feature 17
+  Positions: [8]
+  Description:  Spanish and Portuguese words related to code and computers
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/17
+
+Layer 0, Feature 18
+  Positions: [8]
+  Description: code snippets containing the word "return"
+  URL: https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-transcoder-16k/18
+
+Layer 3, Feature 3205
+  Positions: [2, 3, 5, 7]
+  Description:  code snippets and documentation references, possibly related to web development
+  URL: https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-transcoder-16k/3205
+
+Layer 4, Feature 14857
+  Positions: [2, 3, 5, 7]
+  Description: code snippets and license agreements
+  URL: https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-transcoder-16k/14857
+
+Layer 6, Feature 2267
+  Positions: [7, 8]
+  Description: words that appear in programming code, legal jargon, or scientific texts
+  URL: https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-transcoder-16k/2267
+
+Layer 7, Feature 3099
+  Positions: [7, 8]
+  Description:  a variety of reference codes, abbreviations, and identifiers from different fields.
+  URL: https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-transcoder-16k/3099
+
+Layer 8, Feature 3099
+  Positions: [7, 8]
+  Description:  code snippets with specific coding keywords and markup tags
+  URL: https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-transcoder-16k/3099
+
+Layer 11, Feature 3544
+  Positions: [7]
+  Description: scientific or technical words and jargon
+  URL: https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-transcoder-16k/3544
+
+Layer 12, Feature 10440
+  Positions: [8]
+  Description:  questions about the relationship between the value of K and the amount of training data in cross validation
+  URL: https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-transcoder-16k/10440
+
+Layer 14, Feature 3704
+  Positions: [8]
+  Description:  words appearing in a quiz
+  URL: https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-transcoder-16k/3704
+
+Layer 15, Feature 2107
+  Positions: [7]
+  Description:  geographical locations
+  URL: https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-transcoder-16k/2107
+
+Layer 15, Feature 4494
+  Positions: [2]
+  Description: the word "capital" and sometimes letters
+  URL: https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-transcoder-16k/4494
+
+Layer 16, Feature 4298
+  Positions: [8]
+  Description:  mentions of places, especially cities and regions, along with related information
+  URL: https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-transcoder-16k/4298
+
+Layer 16, Feature 12678
+  Positions: [7]
+  Description: cities
+  URL: https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-transcoder-16k/12678
+
+Layer 16, Feature 15223
+  Positions: [8]
+  Description:  words related to legal and financial documents
+  URL: https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-transcoder-16k/15223
+
+Layer 17, Feature 7178
+  Positions: [8]
+  Description:  mentions of leaders and political institutions, specifically referencing the Capitol and White House.
+  URL: https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-transcoder-16k/7178
+
+Layer 18, Feature 6101
+  Positions: [8]
+  Description:  words, phrases, and names related to governments and political entities
+  URL: https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-transcoder-16k/6101
+
+Layer 18, Feature 8959
+  Positions: [8]
+  Description:  references to government, politicians, and financial activity like taxes and campaigns.
+  URL: https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-transcoder-16k/8959
+
+Layer 19, Feature 1445
+  Positions: [8]
+  Description: location information, including addresses, the names of cities and towns, and prepositions like "in" and "of"
+  URL: https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-transcoder-16k/1445
+
+Layer 19, Feature 4857
+  Positions: [8]
+  Description:  locations or administrative territorial entities
+  URL: https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-transcoder-16k/4857
+
+Layer 20, Feature 5916
+  Positions: [8]
+  Description:  references to political entities and locations, especially in the Middle East and Eastern Europe.
+  URL: https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-transcoder-16k/5916
+
+Layer 21, Feature 5943
+  Positions: [8]
+  Description: a mix of location names, political words, and parts of code
+  URL: https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-transcoder-16k/5943
+
+Layer 21, Feature 14975
+  Positions: [8]
+  Description:  words related to governance, government, elections, and the legal system including courts and law
+  URL: https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-transcoder-16k/14975
+
+Layer 23, Feature 6617
+  Positions: [8]
+  Description:  common short words such as prepositions, articles, conjunctions and pronouns.
+  URL: https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-transcoder-16k/6617
+
